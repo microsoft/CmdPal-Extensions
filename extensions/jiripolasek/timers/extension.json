@@ -2,8 +2,8 @@
   "$schema": "../../../.github/schemas/extension.schema.json",
   "id": "jiripolasek.timers",
   "title": "Timers",
-  "shortDescription": "Run countdowns and stopwatches, record laps, and track active timers in the Dock.",
-  "description": "Run named countdowns and stopwatches side by side in PowerToys Command Palette. Type a duration like Focus 25m or a finish time like until 15:30, preview the countdown, and press Enter to start. Save frequently used timers as templates, choose an alarm sound or a silent notification, and snooze or extend a countdown.\n\nRecord stopwatch laps with split and elapsed times and see your fastest and slowest laps. Pin individual timers, stopwatches, or templates to the Dock, or add a band to follow all active timers or stopwatches. Timers, templates, stopwatches, and laps are saved across restarts.",
+  "shortDescription": "Run countdowns and stopwatches side by side and check them at a glance in the Dock.",
+  "description": "Type Focus 25m in PowerToys Command Palette and choose Start timer. Try 7m Eggs, 90s, or 1h 30m. Both 5 and 05:00 mean five minutes. To set a finish time, type until 3:30 PM or until 15:30.\n\nStart another countdown while the first runs, or keep a stopwatch going alongside it. Pin any of them to the Dock to check the time while you work.\n\nSave the countdowns you use often so you can start them again with one command. Snooze a timer if you need a little longer. Record stopwatch laps and see your fastest and slowest times.",
   "author": {
     "name": "Jiri Polasek",
     "url": "https://github.com/jiripolasek"
