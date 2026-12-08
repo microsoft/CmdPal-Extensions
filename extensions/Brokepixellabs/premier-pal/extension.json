@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "BrokePixelLabs.Premier-pal",
+  "listed": false,
+  "title": "Premier-pal",
+  "shortDescription": "An extension that shows lives scores, standings and fixtures of the english premier league",
+  "description": "An extension that shows lives scores, standings and fixtures of the english premier league with dock support and multi matches support.",
+  "author": {
+    "name": "Broke Pixel Labs",
+    "url": "https://github.com/RitvikGH"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/RitvikGH/Premier-Pal",
+  "tags": ["football", "livescores", "premierLeague", "soccer", "sports"],
+  "categories": ["entertainment", "utilities-and-tools"],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NKSBR1Q69XC"
+    }
+  ]
+}
