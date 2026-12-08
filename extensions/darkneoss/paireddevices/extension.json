@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "darkneoss.paireddevices",
+  "title": "Paired Devices",
+  "shortDescription": "Your paired Bluetooth® devices and their battery in Command Palette and its Dock, with low battery alerts.",
+  "description": "See every paired Bluetooth® device with an icon by type, connected devices first, and the battery of those that report it. Pin it to the Dock to keep the battery of your mouse, keyboard or headset always in view, lowest first. A Windows notification warns when a device drops below the threshold (15% by default, adjustable from 5 to 30%) and again when it is almost empty. Rename devices inside the extension without changing their Windows name.\n\nBattery comes from Windows itself and, for Bluetooth LE devices, from the standard Battery Service. Everything stays on your PC: no network access, no telemetry.\n\nUnofficial and open source. Not affiliated with, endorsed by or sponsored by Microsoft or Bluetooth SIG. The Bluetooth® word mark is a registered trademark owned by Bluetooth SIG, Inc.",
+  "author": {
+    "name": "darkneoss",
+    "url": "https://github.com/darkneoss"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/darkneoss/BluetoothCmdPal",
+  "tags": ["bluetooth", "battery", "devices", "dock"],
+  "categories": ["utilities-and-tools"],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NHGSGRH23L3"
+    }
+  ]
+}
