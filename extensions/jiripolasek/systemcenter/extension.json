@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "jiripolasek.systemcenter",
+  "title": "System Center",
+  "shortDescription": "Bring a system menu, tray icons, and live controls to your Dock with 17 built-in bands. Run 50+ Windows commands for audio, Wi-Fi, Bluetooth, displays, and power.",
+  "description": "Bring your everyday Start menu and taskbar shortcuts to the Command Palette Dock. Open Settings, Task Manager, folders, and power actions from the System menu. Pin Task View and Show desktop, open Windows notifications, and choose which tray icons stay visible.\n\nStart with 17 built-in Dock bands and pin dozens of individual shortcuts. Mute your microphone in one click, see live volume and network status, or copy your current IP address right from the Dock.\n\nRun more than 50 searchable Windows commands from PowerToys Command Palette. Switch to your headphones, mix audio per app, connect to Wi-Fi or a saved VPN, and browse Bluetooth devices. Check battery levels for supported devices, extend your desktop, adjust brightness and HDR where supported, or switch power modes.",
+  "author": {
+    "name": "Jiri Polasek",
+    "url": "https://github.com/jiripolasek"
+  },
+  "icon": "icon.png",
+  "homepage": "https://systemcenter.jiripolasek.com/",
+  "tags": [
+    "audio",
+    "wi-fi",
+    "bluetooth",
+    "vpn",
+    "dock"
+  ],
+  "categories": [
+    "utilities-and-tools",
+    "productivity"
+  ],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NR7FDMS0CKF"
+    }
+  ],
+  "detection": {
+    "packageFamilyName": "JiriPolasek.SystemCenterforCommandPalette_15b1mzc2p8w76"
+  }
+}
