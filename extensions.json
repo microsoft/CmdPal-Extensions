@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/.github/schemas/gallery.schema.json",
   "version": "1.0",
-  "generatedAt": "2026-12-03T06:35:55Z",
-  "extensionCount": 112,
+  "generatedAt": "2026-12-09T06:34:27Z",
+  "extensionCount": 114,
   "extensions": [
     {
       "id": "1morr.inkling",
@@ -508,7 +508,7 @@
       "id": "bambinosk.cards",
       "title": "Cards",
       "shortDescription": "Browse, search and update your Trello boards, lists and cards from Command Palette. Create, edit, move, complete and comment on cards without a browser.",
-      "description": "Cards For Command Palette puts your Trello boards inside PowerToys Command Palette. Open Command Palette with your activation shortcut, type \"Cards\", and find, open and update cards without switching to a browser.\n\nBROWSE AND SEARCH\n- Boards, lists and cards in one place, with live search on every page\n- Filter cards by All, Completed, Incomplete or Overdue\n- Search every card on a board, including archived cards\n- Pin the boards and lists you use most\n\nREAD AND UPDATE CARDS\n- See a card's description, labels and due date in a side panel\n- Optionally load checklists, members and attachments\n- Create a card by typing its name in the search box\n- Edit a card's title and description\n- Mark cards complete or incomplete\n- Move cards within a list, move a card to another list, or copy it\n- Read, add, edit, delete and copy comments\n- Archive cards, open them in Trello, or copy their link\n\nKEYBOARD SHORTCUTS\nEnter opens the selected item, Ctrl+Enter marks a card complete, Ctrl+K shows every action, Ctrl+Up/Down reorder cards, Ctrl+R refreshes.\n\nSIGN IN AND PRIVACY\nSign in with your own Trello account through Trello's OAuth 2.0 page. Your password is entered only on Trello's site. Access tokens are stored in Windows Credential Locker. There is no analytics or telemetry; the extension contacts only Trello and Atlassian's sign-in service.\n\nREQUIREMENTS\nWindows 10 version 2004 or later, or Windows 11 (x64 or ARM64); PowerToys with Command Palette enabled; a Trello account.\n\nThis is an unofficial extension made by an independent developer. It is not affiliated with, endorsed by, or sponsored by Atlassian or Trello. Trello is a trademark of Atlassian.",
+      "description": "Cards For Command Palette puts your Trello boards inside PowerToys Command Palette. Open Command Palette with your activation shortcut, type \"Cards\", and find, open and update cards without switching to a browser.\n\nBROWSE AND SEARCH\n- Boards, lists and cards in one place, with live search on every page\n- Find boards, lists and cards straight from the main Command Palette search\n- See how many cards each list has\n- Filter cards by All, Completed, Incomplete or Overdue\n- Search every card on a board, including archived cards\n- Pin the boards and lists you use most\n\nREAD AND UPDATE CARDS\n- See a card's description, labels and due date in a side panel\n- Optionally load checklists, members and attachments\n- Create a card by typing its name in the search box\n- Edit a card's title, description, due date and labels\n- Create labels in any Trello color\n- Mark cards complete or incomplete\n- Reorder cards, move a card to another list, or copy it\n- Read, add, edit, delete and copy comments\n- Archive cards, open them in Trello, or copy their link\n\nMANAGE LISTS\n- Create, rename, reorder and archive lists\n\nKEYBOARD SHORTCUTS\nEnter opens the selected item, Ctrl+Enter marks a card complete, Ctrl+K shows every action, Ctrl+E edits a card, Ctrl+M moves it, Ctrl+Up/Down reorder cards and lists, Ctrl+R refreshes.\n\nSIGN IN AND PRIVACY\nSign in with your own Trello account through Trello's OAuth 2.0 page. Your password is entered only on Trello's site. Access tokens are stored in Windows Credential Locker. There is no analytics or telemetry; the extension contacts only Trello and Atlassian's sign-in service.\n\nThis is an unofficial extension made by an independent developer. It is not affiliated with, endorsed by, or sponsored by Atlassian or Trello. Trello is a trademark of Atlassian.",
       "author": {
         "name": "BambinoSK",
         "url": "https://github.com/BambinoSK"
@@ -535,9 +535,10 @@
       },
       "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/icon.png",
       "screenshotUrls": [
-        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/01-card-actions.png",
-        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/02-cards.png",
-        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/03-lists.png"
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/01-cards.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/02-card-actions.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/03-main-search.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bambinosk/cards/screenshots/04-lists.png"
       ],
       "addedAt": "2026-11-23"
     },
@@ -847,6 +848,39 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/darkace/market-pulse/icon.png",
       "addedAt": "2026-11-23"
+    },
+    {
+      "id": "darkneoss.paireddevices",
+      "title": "Paired Devices",
+      "shortDescription": "Your paired Bluetooth® devices and their battery in Command Palette and its Dock, with low battery alerts.",
+      "description": "See every paired Bluetooth® device with an icon by type, connected devices first, and the battery of those that report it. Pin it to the Dock to keep the battery of your mouse, keyboard or headset always in view, lowest first. A Windows notification warns when a device drops below the threshold (15% by default, adjustable from 5 to 30%) and again when it is almost empty. Rename devices inside the extension without changing their Windows name.\n\nBattery comes from Windows itself and, for Bluetooth LE devices, from the standard Battery Service. Everything stays on your PC: no network access, no telemetry.\n\nUnofficial and open source. Not affiliated with, endorsed by or sponsored by Microsoft or Bluetooth SIG. The Bluetooth® word mark is a registered trademark owned by Bluetooth SIG, Inc.",
+      "author": {
+        "name": "darkneoss",
+        "url": "https://github.com/darkneoss"
+      },
+      "homepage": "https://github.com/darkneoss/BluetoothCmdPal",
+      "tags": [
+        "bluetooth",
+        "battery",
+        "devices",
+        "dock"
+      ],
+      "categories": [
+        "utilities-and-tools"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NHGSGRH23L3"
+        }
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/darkneoss/paireddevices/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/darkneoss/paireddevices/screenshots/01-devices.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/darkneoss/paireddevices/screenshots/02-dock-band.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/darkneoss/paireddevices/screenshots/03-notification.png"
+      ],
+      "addedAt": "2026-12-09"
     },
     {
       "id": "darkneoss.raindrop",
@@ -1824,6 +1858,45 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/jiripolasek/symbols-and-emojis/icon.png",
       "addedAt": "2026-04-10"
+    },
+    {
+      "id": "jiripolasek.systemcenter",
+      "title": "System Center",
+      "shortDescription": "Bring a system menu, tray icons, and live controls to your Dock with 17 built-in bands. Run 50+ Windows commands for audio, Wi-Fi, Bluetooth, displays, and power.",
+      "description": "Bring your everyday Start menu and taskbar shortcuts to the Command Palette Dock. Open Settings, Task Manager, folders, and power actions from the System menu. Pin Task View and Show desktop, open Windows notifications, and choose which tray icons stay visible.\n\nStart with 17 built-in Dock bands and pin dozens of individual shortcuts. Mute your microphone in one click, see live volume and network status, or copy your current IP address right from the Dock.\n\nRun more than 50 searchable Windows commands from PowerToys Command Palette. Switch to your headphones, mix audio per app, connect to Wi-Fi or a saved VPN, and browse Bluetooth devices. Check battery levels for supported devices, extend your desktop, adjust brightness and HDR where supported, or switch power modes.",
+      "author": {
+        "name": "Jiri Polasek",
+        "url": "https://github.com/jiripolasek"
+      },
+      "homepage": "https://systemcenter.jiripolasek.com/",
+      "tags": [
+        "audio",
+        "wi-fi",
+        "bluetooth",
+        "vpn",
+        "dock"
+      ],
+      "categories": [
+        "utilities-and-tools",
+        "productivity"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NR7FDMS0CKF"
+        }
+      ],
+      "detection": {
+        "packageFamilyName": "JiriPolasek.SystemCenterforCommandPalette_15b1mzc2p8w76"
+      },
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/jiripolasek/systemcenter/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/jiripolasek/systemcenter/screenshots/01-command-palette-home.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/jiripolasek/systemcenter/screenshots/02-volume-and-mixer.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/jiripolasek/systemcenter/screenshots/03-wifi-and-network.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/jiripolasek/systemcenter/screenshots/04-battery-and-power.png"
+      ],
+      "addedAt": "2026-12-09"
     },
     {
       "id": "jiripolasek.timers",
