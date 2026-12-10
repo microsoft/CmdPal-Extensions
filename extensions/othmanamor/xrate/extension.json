@@ -1,9 +1,9 @@
 {
     "$schema": "../../../.github/schemas/extension.schema.json",
     "id": "othmanamor.xrate",
-    "title": "xRate",
-    "shortDescription": "Fast, open-source real-time currency converter.",
-    "description": "xRate integrates with the Windows Command Palette to provide real-time currency exchange rates. Perform instant conversions between 160+ currencies directly from your workflow.",
+    "title": "xRate: Currency Converter",
+    "shortDescription": "Convert currencies, metals and crypto as you type, into several currencies at once, with daily rates, a details pane and a Dock band of your favorites. Free, no ads, open source.",
+    "description": "xRate brings a fast currency converter to Command Palette. Type an amount and a currency, and the converted value appears as you type. No window to open, no account, no ads.\n\nCONVERT AS YOU TYPE\n• Type \"100 usd to eur\", \"50 £ in yen\" or simply \"1 btc\".\n• Convert into several currencies at once: \"100 usd to eur, gbp, jpy\".\n• Plain phrases work in English and French, such as \"100 dollars to euros\".\n• Short amounts like \"2k\" or \"1.5m\", percentages like \"49.99 usd +20% to eur\", and mixed-currency totals like \"100 usd + 50 gbp\".\n• Convert at a past date with historical rates, or include a bank fee.\n• More than 150 currencies, plus gold, silver, platinum, palladium and popular cryptocurrencies such as Bitcoin and Ethereum.\n\nSEE MORE ABOUT EVERY RATE\n• Details pane: rate and inverse rate, source and date, low, high and change over 7 and 30 days, a quick table for 1, 10, 100 and 1,000, and the amount after fees.\n• Check your bank: type \"112€ = 120$\" to see how far its rate is from the daily rate.\n\nDOCK AND PINS\n• Show your first 5 favorites in a Dock band, with each pair's rate and daily change.\n• Pin a favorite pair to the Dock or to the home page.\n\nYOUR FAVORITES\n• Shares its favorite currencies with the xRate app when it is installed, or keeps its own favorites and fee without it.\n• Add, remove or reorder favorites from the palette, and undo a removal right away.\n\nFAST AND HANDY\n• The last downloaded rate is shown right away with its age, then refreshed.\n• Copy the result, the rate, a sentence or a dated receipt, or open the conversion in the xRate app.\n• Keyboard shortcuts in the actions menu, and Tab completes currency codes.\n• Browse every supported currency, filtered by currencies, crypto, metals or favorites.\n\nRELIABLE AND PRIVATE\n• Daily exchange rates from Frankfurter (European Central Bank and other central banks), with an automatic backup source.\n• The latest downloaded rates stay available offline.\n• No personal data collected, no tracking. Available in 7 languages.\n\nRequires PowerToys 0.97 or later. Free and open source under the MIT License.",
     "author": {
         "name": "Othman AMOR",
         "url": "https://github.com/Hotman75"
@@ -13,8 +13,9 @@
     "tags": [
         "currency",
         "converter",
-        "finance",
-        "exchange"
+        "exchange rates",
+        "crypto",
+        "finance"
     ],
     "categories": [
         "productivity",
@@ -25,5 +26,8 @@
             "type": "msstore",
             "id": "9pfkdjxlfwsh"
         }
-    ]
+    ],
+    "detection": {
+        "packageFamilyName": "OthmanAMOR.xRate-CommandPaletteExtension_gp2fqdvergf06"
+    }
 }
