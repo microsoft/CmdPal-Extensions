@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "jiripolasek.downloads",
+  "title": "Downloads",
+  "shortDescription": "Open or copy your latest download, search across download folders, and see new downloads on the Dock.",
+  "description": "See up to 100 recent files from the folders you choose. New downloads appear in their own group, and a badge on the Dock shows how many you haven't seen.\n\nSearch subfolders by file name or extension, sort by date modified, name, or size, and preview images in Gallery view. From Command Palette Home, open the latest file, show it in File Explorer, or copy the file or its path to the clipboard.",
+  "author": {
+    "name": "Jiri Polasek",
+    "url": "https://github.com/jiripolasek"
+  },
+  "icon": "icon.png",
+  "homepage": "https://downloads.jiripolasek.com/",
+  "tags": [
+    "downloads",
+    "files",
+    "folders",
+    "clipboard",
+    "dock"
+  ],
+  "categories": [
+    "utilities-and-tools",
+    "productivity"
+  ],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NQVLBN0CJNC"
+    }
+  ],
+  "detection": {
+    "packageFamilyName": "JiriPolasek.DownloadsforCommandPalette_15b1mzc2p8w76"
+  }
+}
