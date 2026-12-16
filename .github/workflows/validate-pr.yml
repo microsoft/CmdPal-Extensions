@@ -5,6 +5,10 @@ on:
     branches: [main]
     paths:
       - "extensions/**"
+      - ".github/scripts/validate.py"
+      - ".github/scripts/test_validate.py"
+      - ".github/scripts/requirements.txt"
+      - ".github/workflows/validate-pr.yml"
 
 permissions:
   contents: read
@@ -25,6 +29,9 @@ jobs:
 
       - name: Install dependencies
         run: pip install -r .github/scripts/requirements.txt
+
+      - name: Test extension validator
+        run: python -m unittest discover -s .github/scripts -p "test_*.py"
 
       - name: Validate extension submission
         env:

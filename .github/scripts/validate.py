@@ -85,6 +85,12 @@ WINGET_PKGS_RAW_URL = (
 )
 NETWORK_TIMEOUT = 15
 
+UNLISTED_WARNING = (
+    'The "listed" field is explicitly false, so this extension will be omitted '
+    "from the generated public gallery. Remove the field or change it to true "
+    "unless this is intentional."
+)
+
 
 # ---------------------------------------------------------------------------
 # Helpers
@@ -172,6 +178,79 @@ def build_id_index(exclude_folder: pathlib.Path | None = None) -> dict[str, path
                 except (json.JSONDecodeError, OSError):
                     pass
     return index
+
+
+def _find_json_property_line(path: pathlib.Path, property_name: str) -> int | None:
+    """Return the line containing a JSON property, if found."""
+    pattern = re.compile(
+        rf'(?<!\\)"{re.escape(property_name)}"\s*:'
+    )
+    try:
+        content = path.read_text(encoding="utf-8")
+    except OSError:
+        return None
+    match = pattern.search(content)
+    if match is None:
+        return None
+    return content.count("\n", 0, match.start()) + 1
+
+
+def _escape_workflow_value(value: str, *, is_property: bool = False) -> str:
+    """Escape a value for a GitHub Actions workflow command."""
+    escaped = (
+        value.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+    )
+    if is_property:
+        escaped = escaped.replace(":", "%3A").replace(",", "%2C")
+    return escaped
+
+
+def _github_actions_warning(
+    message: str,
+    file_path: pathlib.Path,
+    *,
+    line: int | None = None,
+) -> str:
+    """Format a GitHub Actions warning annotation."""
+    relative_path = file_path.resolve().relative_to(REPO_ROOT.resolve())
+    properties = [
+        f"file={_escape_workflow_value(relative_path.as_posix(), is_property=True)}"
+    ]
+    if line is not None:
+        properties.append(f"line={line}")
+    properties.append("title=Extension omitted from public gallery")
+    return (
+        f"::warning {','.join(properties)}::"
+        f"{_escape_workflow_value(message)}"
+    )
+
+
+class _AnnotatedWarning(str):
+    """Warning text with GitHub Actions annotation metadata."""
+
+    def __new__(
+        cls,
+        message: str,
+        *,
+        file_path: pathlib.Path,
+        line: int | None,
+    ) -> "_AnnotatedWarning":
+        warning = super().__new__(cls, message)
+        warning.file_path = file_path
+        warning.line = line
+        return warning
+
+
+def _build_unlisted_warning(
+    display_path: str,
+    ext_json_path: pathlib.Path,
+) -> _AnnotatedWarning:
+    """Build the manifest warning and its source annotation metadata."""
+    return _AnnotatedWarning(
+        f"{display_path}/extension.json: {UNLISTED_WARNING}",
+        file_path=ext_json_path,
+        line=_find_json_property_line(ext_json_path, "listed"),
+    )
 
 
 # ---------------------------------------------------------------------------
@@ -407,14 +486,18 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
         errors.append(f"{display_path}/extension.json: Invalid JSON – {exc}")
         return errors, warnings
 
-    # 3. JSON Schema validation
+    # 3. Warn when the extension will intentionally or unintentionally be hidden
+    if data.get("listed") is False:
+        warnings.append(_build_unlisted_warning(display_path, ext_json_path))
+
+    # 4. JSON Schema validation
     try:
         jsonschema.validate(instance=data, schema=schema)
     except jsonschema.ValidationError as exc:
         path = " -> ".join(str(p) for p in exc.absolute_path) if exc.absolute_path else "(root)"
         errors.append(f"{display_path}/extension.json: Schema validation error at '{path}': {exc.message}")
 
-    # 4. id must match folder path (author/extension-name -> author.extension-name)
+    # 5. id must match folder path (author/extension-name -> author.extension-name)
     ext_id = data.get("id", "")
     author_dir = folder.parent.name
     expected_id = f"{author_dir}.{folder_name}"
@@ -424,14 +507,14 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
             f"does not match expected \"{expected_id}\" (from folder path {author_dir}/{folder_name}/)"
         )
 
-    # 5. id must be a valid author.extension-name format
+    # 6. id must be a valid author.extension-name format
     if ext_id and not ID_PATTERN.match(ext_id):
         errors.append(
             f"{author_dir}/{folder_name}/extension.json: 'id' field \"{ext_id}\" is not valid. "
             f"Must be author.extension-name format (e.g. \"jiripolasek.media-controls\")."
         )
 
-    # 6. Icon file must exist, be PNG/JPEG, and ≤100 KB
+    # 7. Icon file must exist, be PNG/JPEG, and ≤100 KB
     icon_filename = data.get("icon", "")
     if icon_filename:
         icon_path = folder / icon_filename
@@ -454,7 +537,7 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
                     f"exceeds {MAX_ICON_SIZE_KB} KB limit"
                 )
 
-    # 7. Tags validation (when provided)
+    # 8. Tags validation (when provided)
     tags = data.get("tags", [])
     if isinstance(tags, list):
         if len(tags) > MAX_TAGS:
@@ -469,7 +552,7 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
                     f"exceeds {MAX_TAG_LENGTH} character limit ({len(tag)} chars)"
                 )
 
-    # 8. Duplicate ID check across the gallery
+    # 9. Duplicate ID check across the gallery
     if ext_id and ext_id in id_index:
         other = id_index[ext_id]
         other_display = f"{other.parent.name}/{other.name}"
@@ -478,7 +561,7 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
             f"already used by {other_display}/"
         )
 
-    # 9. Categories validation (when provided)
+    # 10. Categories validation (when provided)
     categories = data.get("categories", [])
     if isinstance(categories, list):
         if len(categories) > MAX_CATEGORIES:
@@ -499,7 +582,7 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
                 f"Each category must be unique."
             )
 
-    # 10. Screenshots validation (optional folder)
+    # 11. Screenshots validation (optional folder)
     screenshots_dir = folder / "screenshots"
     if screenshots_dir.is_dir():
         screenshot_files = [
@@ -535,7 +618,7 @@ def validate_extension(folder: pathlib.Path, schema: dict, id_index: dict[str, p
                     f"{size_kb:.1f} KB, exceeds {MAX_SCREENSHOT_SIZE_KB} KB limit"
                 )
 
-    # 11. Install source validation (network-dependent)
+    # 12. Install source validation (network-dependent)
     # Skip for unlisted extensions which may use placeholder install source IDs.
     if not skip_network and data.get("listed", True):
         extension_title = data.get("title", "")
@@ -671,6 +754,17 @@ def main() -> int:
         )
         for warn in warnings:
             print(f"  ⚠️  {warn}")
+            if (
+                os.environ.get("GITHUB_ACTIONS") == "true"
+                and isinstance(warn, _AnnotatedWarning)
+            ):
+                print(
+                    _github_actions_warning(
+                        warn,
+                        warn.file_path,
+                        line=warn.line,
+                    )
+                )
         total_warnings.extend(warnings)
         if errors:
             for err in errors:
