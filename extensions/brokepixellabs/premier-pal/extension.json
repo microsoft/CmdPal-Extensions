@@ -1,7 +1,7 @@
 {
   "$schema": "../../../.github/schemas/extension.schema.json",
   "id": "brokepixellabs.premier-pal",
-  "listed": false,
+  "listed": true,
   "title": "Premier-pal",
   "shortDescription": "An extension that shows lives scores, standings and fixtures of the english premier league",
   "description": "An extension that shows lives scores, standings and fixtures of the english premier league with dock support and multi matches support.",
