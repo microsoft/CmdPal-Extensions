@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "forbish.audio-and-video-controls",
+  "title": "Audio and Video Controls",
+  "shortDescription": "See speaker and microphone levels and the status of your cameras on the PowerToys Command Palette Dock. Switch audio devices, adjust volume, toggle mute, and open device settings.",
+  "description": "Manage your speakers, microphone, and cameras from the PowerToys Command Palette Dock. Pin each control individually to keep the devices you use most within reach.\n\nUse a headset for calls and speakers for everything else. Choose separate Windows defaults for calls and other audio, or use one device for both. When the defaults differ, you can adjust volume and mute each device independently.\n\nThe microphone pin shows the volume and mute state of your default communications microphone. The speaker pin follows your default output. Open either flyout to change devices, open device properties, or go to Volume Mixer.\n\nCheck whether each camera is active, inactive, blocked, or disabled when Windows and the device report that status. Open its Windows settings directly from the camera flyout.\n\nRequires Windows 11 and Microsoft PowerToys with Command Palette and its Dock enabled.",
+  "author": {
+    "name": "Forbish",
+    "url": "https://github.com/forbish"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/forbish/cmdpal-av-controls",
+  "tags": [
+    "dock",
+    "volume",
+    "microphone",
+    "camera",
+    "mute"
+  ],
+  "categories": [
+    "utilities-and-tools"
+  ],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NJTL6N31851"
+    }
+  ]
+}
