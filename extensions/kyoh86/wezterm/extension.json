@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "kyoh86.wezterm",
+  "title": "WezTerm",
+  "shortDescription": "Search your WezTerm profiles and open a shell or WSL domain in a new window or tab.",
+  "description": "WezTerm for Command Palette integrates with the Windows Command Palette in Microsoft PowerToys. Search for “WezTerm profiles” and choose a shell, WSL distribution or development environment without opening a terminal first.\n\nPress Enter to open the selected profile in a new window, or choose Open in a new tab to reuse an existing WezTerm window. The list follows the order of launch_menu in your wezterm.lua file. If the menu is empty, the extension lists explicitly configured domains or offers your default shell.\n\nRequires Microsoft PowerToys with Command Palette enabled and WezTerm installed separately. Install WezTerm in its default folder or add its folder to PATH. Opening the list runs your local WezTerm Lua configuration. Only use configuration files you trust.\n\nThis is an independent open-source extension. It does not include WezTerm or PowerToys.",
+  "author": {
+    "name": "kyoh86",
+    "url": "https://github.com/kyoh86"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/kyoh86/cmdpal-wezterm",
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NL11V3Z70FZ"
+    }
+  ],
+  "tags": [
+    "WezTerm",
+    "terminal",
+    "WSL",
+    "shell",
+    "profiles"
+  ],
+  "categories": [
+    "developer-tools",
+    "productivity"
+  ],
+  "detection": {
+    "packageFamilyName": "kyoh86.WezTermforCommandPalette_rbzsbq0qs81k2"
+  }
+}
