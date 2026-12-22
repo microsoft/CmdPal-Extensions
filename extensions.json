@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/.github/schemas/gallery.schema.json",
   "version": "1.0",
-  "generatedAt": "2026-12-15T19:02:44Z",
-  "extensionCount": 115,
+  "generatedAt": "2026-12-22T06:35:38Z",
+  "extensionCount": 118,
   "extensions": [
     {
       "id": "1morr.inkling",
@@ -611,6 +611,41 @@
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bdbai/base64-converter/screenshots/02-decode-view.png"
       ],
       "addedAt": "2026-05-10"
+    },
+    {
+      "id": "brokepixellabs.premier-pal",
+      "title": "Premier-pal",
+      "shortDescription": "An extension that shows lives scores, standings and fixtures of the english premier league",
+      "description": "An extension that shows lives scores, standings and fixtures of the english premier league with dock support and multi matches support.",
+      "author": {
+        "name": "Broke Pixel Labs",
+        "url": "https://github.com/RitvikGH"
+      },
+      "homepage": "https://github.com/RitvikGH/Premier-Pal",
+      "tags": [
+        "football",
+        "livescores",
+        "premierLeague",
+        "soccer",
+        "sports"
+      ],
+      "categories": [
+        "entertainment",
+        "utilities-and-tools"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NKSBR1Q69XC"
+        }
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/screenshots/01-Fixtures.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/screenshots/02-Team-standings.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/screenshots/03-Dock-view.png"
+      ],
+      "addedAt": "2026-12-22"
     },
     {
       "id": "brunnobb.change-audio-device",
@@ -1315,6 +1350,41 @@
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/fefedu973/universal-search-suggestions/screenshots/05-url-detection.png"
       ],
       "addedAt": "2026-05-10"
+    },
+    {
+      "id": "forbish.audio-and-video-controls",
+      "title": "Audio and Video Controls",
+      "shortDescription": "See speaker and microphone levels and the status of your cameras on the PowerToys Command Palette Dock. Switch audio devices, adjust volume, toggle mute, and open device settings.",
+      "description": "Manage your speakers, microphone, and cameras from the PowerToys Command Palette Dock. Pin each control individually to keep the devices you use most within reach.\n\nUse a headset for calls and speakers for everything else. Choose separate Windows defaults for calls and other audio, or use one device for both. When the defaults differ, you can adjust volume and mute each device independently.\n\nThe microphone pin shows the volume and mute state of your default communications microphone. The speaker pin follows your default output. Open either flyout to change devices, open device properties, or go to Volume Mixer.\n\nCheck whether each camera is active, inactive, blocked, or disabled when Windows and the device report that status. Open its Windows settings directly from the camera flyout.\n\nRequires Windows 11 and Microsoft PowerToys with Command Palette and its Dock enabled.",
+      "author": {
+        "name": "Forbish",
+        "url": "https://github.com/forbish"
+      },
+      "homepage": "https://github.com/forbish/cmdpal-av-controls",
+      "tags": [
+        "dock",
+        "volume",
+        "microphone",
+        "camera",
+        "mute"
+      ],
+      "categories": [
+        "utilities-and-tools"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NJTL6N31851"
+        }
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/01-dock.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/02-speaker-flyout.jpg",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/03-microphone-flyout.jpg",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/04-microphone-roles.jpg"
+      ],
+      "addedAt": "2026-12-22"
     },
     {
       "id": "getaktar.aktar",
@@ -2295,6 +2365,42 @@
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/koichi-kobayashi/services-search/screenshots/03-filter-services-power.png"
       ],
       "addedAt": "2026-09-25"
+    },
+    {
+      "id": "kyoh86.wezterm",
+      "title": "WezTerm",
+      "shortDescription": "Search your WezTerm profiles and open a shell or WSL domain in a new window or tab.",
+      "description": "WezTerm for Command Palette integrates with the Windows Command Palette in Microsoft PowerToys. Search for “WezTerm profiles” and choose a shell, WSL distribution or development environment without opening a terminal first.\n\nPress Enter to open the selected profile in a new window, or choose Open in a new tab to reuse an existing WezTerm window. The list follows the order of launch_menu in your wezterm.lua file. If the menu is empty, the extension lists explicitly configured domains or offers your default shell.\n\nRequires Microsoft PowerToys with Command Palette enabled and WezTerm installed separately. Install WezTerm in its default folder or add its folder to PATH. Opening the list runs your local WezTerm Lua configuration. Only use configuration files you trust.\n\nThis is an independent open-source extension. It does not include WezTerm or PowerToys.",
+      "author": {
+        "name": "kyoh86",
+        "url": "https://github.com/kyoh86"
+      },
+      "homepage": "https://github.com/kyoh86/cmdpal-wezterm",
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NL11V3Z70FZ"
+        }
+      ],
+      "tags": [
+        "WezTerm",
+        "terminal",
+        "WSL",
+        "shell",
+        "profiles"
+      ],
+      "categories": [
+        "developer-tools",
+        "productivity"
+      ],
+      "detection": {
+        "packageFamilyName": "kyoh86.WezTermforCommandPalette_rbzsbq0qs81k2"
+      },
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/kyoh86/wezterm/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/kyoh86/wezterm/screenshots/01-profiles.png"
+      ],
+      "addedAt": "2026-12-22"
     },
     {
       "id": "lamteteeow.powertranslate",
