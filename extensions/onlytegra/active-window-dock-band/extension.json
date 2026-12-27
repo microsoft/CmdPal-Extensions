@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "onlytegra.active-window-dock-band",
+  "title": "Active Window Dock Band",
+  "shortDescription": "Display the active window title and live app icon in real time on the Command Palette Dock, with Waybar-style title normalization.",
+  "description": "Active Window Dock Band brings a real-time active window module to the PowerToys Command Palette Dock, inspired by Waybar, Polybar, and Hyprland.\n\nFeatures:\n- Event-driven Win32 tracking with zero polling (SetWinEventHook).\n- Waybar-style title normalization into a clean \"App — Context\" format for browsers, IDEs, chat/media apps, terminals, games, and any other executable via FileVersionInfo fallback.\n- Live active app icon extraction and caching, including UWP apps inside ApplicationFrameHost.\n- Adaptive Dock label width with safe Unicode grapheme truncation.\n- Quick actions to copy the window title or process name, plus an Active Window details page (title, process, executable path, window class, HWND).\n- Configurable directly in Command Palette Settings (max length, normalization, adaptive width, live icon, desktop label, subtitle, ignore Command Palette focus).\n\nRuns 100% locally with no network access, no accounts, and no telemetry.\n\nRequires Windows 10 (build 19041+) or Windows 11 (x64 or ARM64) and PowerToys Command Palette 0.9+ with Dock enabled. After installing, restart Command Palette, go to Settings -> Dock, and add the Active Window band.",
+  "author": {
+    "name": "Marco Monasterolo",
+    "url": "https://github.com/OnlyTegra"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/OnlyTegra/ActiveWindowDockBand",
+  "tags": [
+    "dock",
+    "active-window",
+    "window-title",
+    "waybar",
+    "productivity"
+  ],
+  "categories": [
+    "productivity",
+    "utilities-and-tools",
+    "personalization"
+  ],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9N48M12JBDZC"
+    }
+  ],
+  "detection": {
+    "packageFamilyName": "63225NoTLAMUCCI.ActiveWindowDockband_004byhcg9y5bg"
+  }
+}
