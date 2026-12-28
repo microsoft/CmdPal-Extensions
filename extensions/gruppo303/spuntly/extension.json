@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "gruppo303.spuntly",
+  "title": "Spuntly",
+  "shortDescription": "Create Spuntly notes and search them from the Command Palette.",
+  "description": "Type anything and choose \"Save in Spuntly\" to create a note without leaving what you are doing. Open Quick capture, show or hide your sticky notes, and optionally search your notes through Spuntly's local access, which stays on this PC. Needs Spuntly, the free notes app for Windows: if it is not installed, the extension shows a link to get it.",
+  "author": { "name": "Gruppo303", "url": "https://github.com/Gruppo303" },
+  "icon": "icon.png",
+  "homepage": "https://spuntly.com/?ref=cmdpal",
+  "installSources": [ { "type": "msstore", "id": "9PP29J7P5DH3" } ],
+  "tags": ["notes", "sticky-notes", "quick-capture", "reminders"],
+  "categories": ["productivity"]
+}
