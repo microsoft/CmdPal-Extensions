@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "springhui.ai-chat-quick-ask",
+  "title": "AI Chat (QuickAsk)",
+  "shortDescription": "Keyboard-first multi-model AI chat with background streaming, Dock status, native Markdown/Mermaid/LaTeX rendering, long-term memory, and AI Todo.",
+  "description": "AI Chat (QuickAsk) brings keyboard-first, multi-model AI conversations directly into Windows PowerToys Command Palette.\n\nKey features:\n- Multi-provider support: Built-in OpenAI, Anthropic (Claude), DeepSeek, Google Gemini, Zhipu GLM, plus one-click presets for local Ollama, OpenRouter, SiliconFlow, Volcengine Ark, and custom OpenAI/Anthropic-compatible gateways.\n- Background streaming & Dock integration: Continue generating responses after closing the palette, monitor live progress and unread status on the Command Palette Dock, pin sessions, resume interrupted output, and receive Windows notifications.\n- Instant input & slash workflows: Ask from the global fallback search, attach clipboard text, screenshots, images, files, or web page content, and use slash prompt templates (/tr, /fix, /sum, /code, /explain, /clip, /mem, /todo) with @provider routing.\n- Rich native rendering: Fluent Adaptive Card chat layout, 29-language syntax-highlighted code blocks, offline Direct2D LaTeX math, and a native Direct2D Mermaid diagram engine (zero WebView2).\n- Local-first memory, Todo & analytics: SQLite + FTS5 full-text search and long-term memory, natural-language AI Todo management via tool calling, and a built-in Token usage analytics dashboard.\n- Privacy & security: Local-first with zero telemetry; API keys are encrypted at rest with Windows DPAPI.\n\nRequires Microsoft PowerToys with Command Palette enabled and your own API key or local Ollama instance.",
+  "author": {
+    "name": "Springhui",
+    "url": "https://github.com/hui3215"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/hui3215/extension-quick-ask",
+  "tags": [
+    "ai",
+    "chat",
+    "llm",
+    "todo",
+    "markdown"
+  ],
+  "categories": [
+    "productivity",
+    "developer-tools",
+    "utilities-and-tools"
+  ],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9P0ZSNLPRP65"
+    }
+  ],
+  "detection": {
+    "packageFamilyName": "Springhui.AIChatQuickAsk_yn321fwtbctbt"
+  }
+}
