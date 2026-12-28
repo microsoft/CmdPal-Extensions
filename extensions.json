@@ -1,8 +1,8 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/.github/schemas/gallery.schema.json",
   "version": "1.0",
-  "generatedAt": "2026-12-15T19:02:44Z",
-  "extensionCount": 115,
+  "generatedAt": "2026-12-28T09:06:17Z",
+  "extensionCount": 120,
   "extensions": [
     {
       "id": "1morr.inkling",
@@ -611,6 +611,41 @@
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/bdbai/base64-converter/screenshots/02-decode-view.png"
       ],
       "addedAt": "2026-05-10"
+    },
+    {
+      "id": "brokepixellabs.premier-pal",
+      "title": "Premier-pal",
+      "shortDescription": "An extension that shows lives scores, standings and fixtures of the english premier league",
+      "description": "An extension that shows lives scores, standings and fixtures of the english premier league with dock support and multi matches support.",
+      "author": {
+        "name": "Broke Pixel Labs",
+        "url": "https://github.com/RitvikGH"
+      },
+      "homepage": "https://github.com/RitvikGH/Premier-Pal",
+      "tags": [
+        "football",
+        "livescores",
+        "premierLeague",
+        "soccer",
+        "sports"
+      ],
+      "categories": [
+        "entertainment",
+        "utilities-and-tools"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NKSBR1Q69XC"
+        }
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/screenshots/01-Fixtures.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/screenshots/02-Team-standings.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/brokepixellabs/premier-pal/screenshots/03-Dock-view.png"
+      ],
+      "addedAt": "2026-12-28"
     },
     {
       "id": "brunnobb.change-audio-device",
@@ -1317,6 +1352,41 @@
       "addedAt": "2026-05-10"
     },
     {
+      "id": "forbish.audio-and-video-controls",
+      "title": "Audio and Video Controls",
+      "shortDescription": "See speaker and microphone levels and the status of your cameras on the PowerToys Command Palette Dock. Switch audio devices, adjust volume, toggle mute, and open device settings.",
+      "description": "Manage your speakers, microphone, and cameras from the PowerToys Command Palette Dock. Pin each control individually to keep the devices you use most within reach.\n\nUse a headset for calls and speakers for everything else. Choose separate Windows defaults for calls and other audio, or use one device for both. When the defaults differ, you can adjust volume and mute each device independently.\n\nThe microphone pin shows the volume and mute state of your default communications microphone. The speaker pin follows your default output. Open either flyout to change devices, open device properties, or go to Volume Mixer.\n\nCheck whether each camera is active, inactive, blocked, or disabled when Windows and the device report that status. Open its Windows settings directly from the camera flyout.\n\nRequires Windows 11 and Microsoft PowerToys with Command Palette and its Dock enabled.",
+      "author": {
+        "name": "Forbish",
+        "url": "https://github.com/forbish"
+      },
+      "homepage": "https://github.com/forbish/cmdpal-av-controls",
+      "tags": [
+        "dock",
+        "volume",
+        "microphone",
+        "camera",
+        "mute"
+      ],
+      "categories": [
+        "utilities-and-tools"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NJTL6N31851"
+        }
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/01-dock.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/02-speaker-flyout.jpg",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/03-microphone-flyout.jpg",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/04-microphone-roles.jpg"
+      ],
+      "addedAt": "2026-12-28"
+    },
+    {
       "id": "getaktar.aktar",
       "title": "Aktar",
       "shortDescription": "Upload files to your own S3, R2 or B2 bucket with Aktar and copy the link, search your uploads, and pause or resume watched folders.",
@@ -1386,6 +1456,39 @@
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/goucey/everythingextension/screenshots/05-search-5.png"
       ],
       "addedAt": "2026-05-10"
+    },
+    {
+      "id": "gruppo303.spuntly",
+      "title": "Spuntly",
+      "shortDescription": "Create Spuntly notes and search them from the Command Palette.",
+      "description": "Type anything and choose \"Save in Spuntly\" to create a note without leaving what you are doing. Open Quick capture, show or hide your sticky notes, and optionally search your notes through Spuntly's local access, which stays on this PC. Needs Spuntly, the free notes app for Windows: if it is not installed, the extension shows a link to get it.",
+      "author": {
+        "name": "Gruppo303",
+        "url": "https://github.com/Gruppo303"
+      },
+      "homepage": "https://spuntly.com/?ref=cmdpal",
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9PP29J7P5DH3"
+        }
+      ],
+      "tags": [
+        "notes",
+        "sticky-notes",
+        "quick-capture",
+        "reminders"
+      ],
+      "categories": [
+        "productivity"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/gruppo303/spuntly/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/gruppo303/spuntly/screenshots/01-search.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/gruppo303/spuntly/screenshots/02-spuntly-page.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/gruppo303/spuntly/screenshots/03-save-in-spuntly.png"
+      ],
+      "addedAt": "2026-12-28"
     },
     {
       "id": "hoobio.bitwarden",
@@ -2297,6 +2400,42 @@
       "addedAt": "2026-09-25"
     },
     {
+      "id": "kyoh86.wezterm",
+      "title": "WezTerm",
+      "shortDescription": "Search your WezTerm profiles and open a shell or WSL domain in a new window or tab.",
+      "description": "WezTerm for Command Palette integrates with the Windows Command Palette in Microsoft PowerToys. Search for “WezTerm profiles” and choose a shell, WSL distribution or development environment without opening a terminal first.\n\nPress Enter to open the selected profile in a new window, or choose Open in a new tab to reuse an existing WezTerm window. The list follows the order of launch_menu in your wezterm.lua file. If the menu is empty, the extension lists explicitly configured domains or offers your default shell.\n\nRequires Microsoft PowerToys with Command Palette enabled and WezTerm installed separately. Install WezTerm in its default folder or add its folder to PATH. Opening the list runs your local WezTerm Lua configuration. Only use configuration files you trust.\n\nThis is an independent open-source extension. It does not include WezTerm or PowerToys.",
+      "author": {
+        "name": "kyoh86",
+        "url": "https://github.com/kyoh86"
+      },
+      "homepage": "https://github.com/kyoh86/cmdpal-wezterm",
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9NL11V3Z70FZ"
+        }
+      ],
+      "tags": [
+        "WezTerm",
+        "terminal",
+        "WSL",
+        "shell",
+        "profiles"
+      ],
+      "categories": [
+        "developer-tools",
+        "productivity"
+      ],
+      "detection": {
+        "packageFamilyName": "kyoh86.WezTermforCommandPalette_rbzsbq0qs81k2"
+      },
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/kyoh86/wezterm/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/kyoh86/wezterm/screenshots/01-profiles.png"
+      ],
+      "addedAt": "2026-12-28"
+    },
+    {
       "id": "lamteteeow.powertranslate",
       "title": "Power Translate",
       "shortDescription": "Translate text instantly using DeepL in Command Palette",
@@ -3047,6 +3186,47 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/nielslaute/teams-meeting-control/icon.png",
       "addedAt": "2026-04-10"
+    },
+    {
+      "id": "onlytegra.active-window-dock-band",
+      "title": "Active Window Dock Band",
+      "shortDescription": "Display the active window title and live app icon in real time on the Command Palette Dock, with Waybar-style title normalization.",
+      "description": "Active Window Dock Band brings a real-time active window module to the PowerToys Command Palette Dock, inspired by Waybar, Polybar, and Hyprland.\n\nFeatures:\n- Event-driven Win32 tracking with zero polling (SetWinEventHook).\n- Waybar-style title normalization into a clean \"App — Context\" format for browsers, IDEs, chat/media apps, terminals, games, and any other executable via FileVersionInfo fallback.\n- Live active app icon extraction and caching, including UWP apps inside ApplicationFrameHost.\n- Adaptive Dock label width with safe Unicode grapheme truncation.\n- Quick actions to copy the window title or process name, plus an Active Window details page (title, process, executable path, window class, HWND).\n- Configurable directly in Command Palette Settings (max length, normalization, adaptive width, live icon, desktop label, subtitle, ignore Command Palette focus).\n\nRuns 100% locally with no network access, no accounts, and no telemetry.\n\nRequires Windows 10 (build 19041+) or Windows 11 (x64 or ARM64) and PowerToys Command Palette 0.9+ with Dock enabled. After installing, restart Command Palette, go to Settings -> Dock, and add the Active Window band.",
+      "author": {
+        "name": "Marco Monasterolo",
+        "url": "https://github.com/OnlyTegra"
+      },
+      "homepage": "https://github.com/OnlyTegra/ActiveWindowDockBand",
+      "tags": [
+        "dock",
+        "active-window",
+        "window-title",
+        "waybar",
+        "productivity"
+      ],
+      "categories": [
+        "productivity",
+        "utilities-and-tools",
+        "personalization"
+      ],
+      "installSources": [
+        {
+          "type": "msstore",
+          "id": "9N48M12JBDZC"
+        }
+      ],
+      "detection": {
+        "packageFamilyName": "63225NoTLAMUCCI.ActiveWindowDockband_004byhcg9y5bg"
+      },
+      "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/onlytegra/active-window-dock-band/icon.png",
+      "screenshotUrls": [
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/onlytegra/active-window-dock-band/screenshots/01-terminal-powershell.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/onlytegra/active-window-dock-band/screenshots/02-firefox-truncated-title.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/onlytegra/active-window-dock-band/screenshots/03-file-explorer.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/onlytegra/active-window-dock-band/screenshots/04-firefox.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/onlytegra/active-window-dock-band/screenshots/05-gemini.png"
+      ],
+      "addedAt": "2026-12-28"
     },
     {
       "id": "othmanamor.xrate",
