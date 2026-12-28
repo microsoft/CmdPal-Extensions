@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../.github/schemas/extension.schema.json",
+  "id": "wissiw.flashcal",
+  "title": "FlashCal",
+  "shortDescription": "Join your next meeting, search today's agenda, copy free working-hour slots, and open the FlashCal taskbar flyout from Command Palette.",
+  "description": "FlashCal brings your calendar into PowerToys Command Palette with four fast, read-only keyboard commands.\n\n- Join next meeting: jump straight into your current or upcoming Microsoft Teams, Google Meet, Zoom, or Webex call.\n- Today and upcoming agenda: search meetings across your synced calendars, copy meeting links, or open events in FlashCal.\n- Copy free slots: copy your open working-hour slots to the clipboard. If a calendar sync is empty, stale, or failed, FlashCal refuses to guess and never reports failed syncs as free time.\n- Open FlashCal: launch the bundled native taskbar calendar flyout for full day and agenda views, live HTTPS .ics feeds, and Microsoft 365 sync.\n\nRequires Windows 11 and Microsoft PowerToys with Command Palette enabled. This Microsoft Store package bundles both the Command Palette extension and the native FlashCal flyout. Zero telemetry and no cloud proxy.\n\nThis is an independent open-source extension and is not an official Microsoft product.",
+  "author": {
+    "name": "WissiW",
+    "url": "https://github.com/WissiW"
+  },
+  "icon": "icon.png",
+  "homepage": "https://github.com/WissiW/FlashCal-CmdPal",
+  "tags": [
+    "calendar",
+    "meetings",
+    "agenda",
+    "schedule",
+    "productivity"
+  ],
+  "categories": [
+    "productivity",
+    "utilities-and-tools"
+  ],
+  "installSources": [
+    {
+      "type": "msstore",
+      "id": "9NC96N5KNCVK"
+    }
+  ],
+  "detection": {
+    "packageFamilyName": "WissiW.FlashCalforCommandPalette_9dpk3fkchmpbw"
+  }
+}
