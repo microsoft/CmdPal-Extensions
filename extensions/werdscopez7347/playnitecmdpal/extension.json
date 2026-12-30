@@ -28,6 +28,10 @@
     {
       "type": "msstore",
       "id": "9NJHQ2QW93NK"
+    },
+    {
+      "type": "winget",
+      "id": "Werdscopez7347.PlayniteCmdPal"
     }
   ]
 }
