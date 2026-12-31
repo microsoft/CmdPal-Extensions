@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/.github/schemas/gallery.schema.json",
   "version": "1.0",
-  "generatedAt": "2026-12-28T11:02:12Z",
+  "generatedAt": "2026-12-31T06:35:33Z",
   "extensionCount": 122,
   "extensions": [
     {
@@ -1379,10 +1379,11 @@
       ],
       "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/icon.png",
       "screenshotUrls": [
-        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/01-dock.png",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/01-store-preview.jpg",
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/02-speaker-flyout.jpg",
         "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/03-microphone-flyout.jpg",
-        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/04-microphone-roles.jpg"
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/04-microphone-roles.jpg",
+        "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/forbish/audio-and-video-controls/screenshots/05-camera-flyout.jpg"
       ],
       "addedAt": "2026-12-28"
     },
@@ -3828,6 +3829,10 @@
         {
           "type": "msstore",
           "id": "9NJHQ2QW93NK"
+        },
+        {
+          "type": "winget",
+          "id": "Werdscopez7347.PlayniteCmdPal"
         }
       ],
       "iconUrl": "https://raw.githubusercontent.com/microsoft/CmdPal-Extensions/main/extensions/werdscopez7347/playnitecmdpal/icon.png",
